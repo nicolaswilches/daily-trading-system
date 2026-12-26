@@ -1,22 +1,17 @@
 {
-  "generated_at": "2026-12-25T02:17:16.319967+00:00",
+  "generated_at": "2026-12-26T02:07:03.486562+00:00",
   "cutoff_date": "2024-05-14",
   "predictions": [
     {
       "ticker": "AAPL",
-      "current_price": 273.4,
-      "target_price": 273.56233945832247,
-      "prob_up": 0.5180562695815594,
+      "current_price": 273.76,
+      "target_price": 273.9225532191308,
+      "prob_up": 0.4823132437572731,
       "pred_log_return": 0.0005936038055203735,
       "signal": "HOLD",
-      "change_pct": -0.14973887001936692,
-      "last_date": "2025-12-26",
+      "change_pct": 0.13167520117045584,
+      "last_date": "2025-12-29",
       "history": [
-        {
-          "date": "2024-12-27",
-          "close": 255.59,
-          "volume": 42355321.0
-        },
         {
           "date": "2024-12-30",
           "close": 252.2,
@@ -1261,25 +1256,25 @@
           "date": "2025-12-26",
           "close": 273.4,
           "volume": 21521802.0
+        },
+        {
+          "date": "2025-12-29",
+          "close": 273.76,
+          "volume": 23715213.0
         }
       ],
       "in_holdout": true
     },
     {
       "ticker": "MSFT",
-      "current_price": 487.71,
-      "target_price": 488.8367323624258,
-      "prob_up": 0.687199165045107,
+      "current_price": 487.1,
+      "target_price": 488.2253231095069,
+      "prob_up": 0.7022878643652034,
       "pred_log_return": 0.002307586160639978,
       "signal": "BUY",
-      "change_pct": -0.06352198680381616,
-      "last_date": "2025-12-26",
+      "change_pct": -0.12507432695658682,
+      "last_date": "2025-12-29",
       "history": [
-        {
-          "date": "2024-12-27",
-          "close": 430.53,
-          "volume": 18117713.0
-        },
         {
           "date": "2024-12-30",
           "close": 424.83,
@@ -2524,25 +2519,25 @@
           "date": "2025-12-26",
           "close": 487.71,
           "volume": 8842175.0
+        },
+        {
+          "date": "2025-12-29",
+          "close": 487.1,
+          "volume": 10893408.0
         }
       ],
       "in_holdout": true
     },
     {
       "ticker": "AMZN",
-      "current_price": 232.52,
-      "target_price": 232.65806573097714,
-      "prob_up": 0.49655097358419414,
+      "current_price": 232.07,
+      "target_price": 232.20779852996674,
+      "prob_up": 0.534456639086856,
       "pred_log_return": 0.0005936038055203735,
       "signal": "HOLD",
-      "change_pct": 0.060246148549802925,
-      "last_date": "2025-12-26",
+      "change_pct": -0.1935317392052327,
+      "last_date": "2025-12-29",
       "history": [
-        {
-          "date": "2024-12-27",
-          "close": 223.75,
-          "volume": 27367147.0
-        },
         {
           "date": "2024-12-30",
           "close": 221.3,
@@ -3787,25 +3782,25 @@
           "date": "2025-12-26",
           "close": 232.52,
           "volume": 15994726.0
+        },
+        {
+          "date": "2025-12-29",
+          "close": 232.07,
+          "volume": 19797909.0
         }
       ],
       "in_holdout": true
     },
     {
       "ticker": "TSLA",
-      "current_price": 475.19,
-      "target_price": 475.088480757888,
-      "prob_up": 0.4055871449350766,
-      "pred_log_return": -0.0002136620886483818,
+      "current_price": 459.64,
+      "target_price": 459.6954487751998,
+      "prob_up": 0.42435100788799407,
+      "pred_log_return": 0.00012062794998470946,
       "signal": "SELL",
-      "change_pct": -2.10341985990935,
-      "last_date": "2025-12-26",
+      "change_pct": -3.2723752604221445,
+      "last_date": "2025-12-29",
       "history": [
-        {
-          "date": "2024-12-27",
-          "close": 431.66,
-          "volume": 82666821.0
-        },
         {
           "date": "2024-12-30",
           "close": 417.41,
@@ -5050,25 +5045,25 @@
           "date": "2025-12-26",
           "close": 475.19,
           "volume": 58780659.0
+        },
+        {
+          "date": "2025-12-29",
+          "close": 459.64,
+          "volume": 66263033.0
         }
       ],
       "in_holdout": true
     },
     {
       "ticker": "NVDA",
-      "current_price": 190.53,
-      "target_price": 190.6848082745456,
-      "prob_up": 0.5744189318105493,
+      "current_price": 188.22,
+      "target_price": 188.3729313674223,
+      "prob_up": 0.4900426752961188,
       "pred_log_return": 0.0008121839954545888,
-      "signal": "BUY",
-      "change_pct": 1.0179735963098402,
-      "last_date": "2025-12-26",
+      "signal": "HOLD",
+      "change_pct": -1.2124074948826946,
+      "last_date": "2025-12-29",
       "history": [
-        {
-          "date": "2024-12-27",
-          "close": 137.01,
-          "volume": 170582603.0
-        },
         {
           "date": "2024-12-30",
           "close": 137.49,
@@ -6313,6 +6308,11 @@
           "date": "2025-12-26",
           "close": 190.53,
           "volume": 139740292.0
+        },
+        {
+          "date": "2025-12-29",
+          "close": 188.22,
+          "volume": 120006103.0
         }
       ],
       "in_holdout": true
